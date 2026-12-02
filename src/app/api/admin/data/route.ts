@@ -3,7 +3,7 @@ import fs from 'fs';
 import path from 'path';
 
 // Aap yahan apna strong password set kar sakte ho
-const ADMIN_PASSWORD = process.env.ADMIN_DATA_PASSWORD || 'kdppatan@2026';
+const ADMIN_PASSWORD = process.env.ADMIN_DATA_PASSWORD || '';
 
 const dataFilePath = path.join(process.cwd(), 'src', 'data', 'college_data.txt');
 
